@@ -1,0 +1,22 @@
+langgraph
+langchain
+grandalf
+typer
+colorama
+dotenv
+openai
+langchain_openai
+# Web Server & API
+fastapi==0.110.0
+uvicorn==0.27.1
+
+# AI & Model Handling
+transformers==4.38.2
+torch==2.2.1
+accelerate==0.27.2
+
+# Performance & Tokenization
+safetensors==0.4.2
+sentencepiece==0.2.0
+
+nemoguardrails

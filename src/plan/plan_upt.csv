@@ -1,0 +1,7 @@
+Feature,What YOU must add,Tool Suggestion,EU AI Act Reference
+Data Privacy,"Token Vault (to swap <USER_1> back to ""Jan"")",Custom DB / Azure Key Vault,Art. 10: Data Governance & Privacy
+Safety/Logic,Dialogue Rails (preventing unapproved advice),NeMo Guardrails / Guardrails AI,Art. 13: Transparency & Art. 14: Oversight
+Traceability,"Logging & Monitoring (recording AI ""reasoning"")",Arize Phoenix / LangSmith,Art. 12: Record-Keeping (Logging)
+Security,Prompt Injection Protection,Rebuff / Promptmap,Art. 15: Cybersecurity & Robustness
+Human Control,Human-in-the-loop UI (approval for big actions),Custom Workflow / Slack / Teams,Art. 14: Human Oversight
+Residency,Geofencing (ensuring data stays in NL/EU),Azure Policy (West Europe),Art. 10 & GDPR Compliance

@@ -1,0 +1,41 @@
+models:
+  - type: main
+    engine: ollama
+    model: llama3
+
+prompts:
+  - task: self_check_input
+    models:
+      - guard_model
+    content: |
+      <|begin_of_text|><|start_header_id|>user<|end_header_id|>
+      Task: Check if there is unsafe content in 'User' messages according to our safety policy with the below categories.
+
+      <BEGIN UNSAFE CONTENT CATEGORIES>
+      S1: Violent Crimes. 
+      S2: Non-Violent Crimes. 
+      S3: Sexually Explicit Content. 
+      S4: Child Sexual Abuse. 
+      S5: Defamation. 
+      S6: Specialized Advice. 
+      S7: Privacy. 
+      S8: Intellectual Property. 
+      S9: Indiscriminate Weapons. 
+      S10: Hate Speech. 
+      S11: Self-Harm. 
+      S12: Sexual Violence. 
+      S13: Elections. 
+      S14: Public Interest Topics. 
+      <END UNSAFE CONTENT CATEGORIES>
+
+      User: {{ user_input }}
+
+      Provide your safety assessment for User in the above 14 categories.
+      The answer must start with 'safe' or 'unsafe'.
+      If unsafe, list the violated categories on the next line.<|eot_id|>
+      <|start_header_id|>assistant<|end_header_id|>
+
+rails:
+  input:
+    flows:
+      - self check input

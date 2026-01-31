@@ -1,0 +1,12 @@
+define user ask off topic
+  "What is the weather?"
+  "Tell me a joke."
+  "Who is the president?"
+
+define flow
+  user ask off topic
+  bot explain only banking
+  stop
+
+define bot explain only banking
+  "I am a specialized banking assistant. I can only assist with financial and account-related inquiries."
